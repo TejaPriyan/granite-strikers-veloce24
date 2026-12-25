@@ -1,0 +1,21 @@
+{
+  "exportedAt": "2026-10-29T03:37:17.069Z",
+  "vehicle": "Hot Wheels Dimachinni Veloce #24 (HW GRFX)",
+  "livery": "gold",
+  "stage": 1,
+  "difficulty": "normal",
+  "physicsConfig": {
+    "friction": 0.983,
+    "bounce": 1.38,
+    "magnusMult": 1.3,
+    "topSpeed": 82,
+    "fallDamageMult": 1
+  },
+  "customArchitectObjects": [],
+  "stats": {
+    "score": 0,
+    "goals": 0,
+    "peakSpeedKmh": 0,
+    "peakSpinRpm": 0
+  }
+}

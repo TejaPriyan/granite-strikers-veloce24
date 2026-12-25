@@ -1,0 +1,25 @@
+{
+  "name": "granite-strikers-veloce24-overdrive",
+  "private": true,
+  "version": "2.4.0",
+  "type": "module",
+  "description": "Granite Strikers: Veloce-24 Overdrive - 120Hz Three.js + React + Multi-Canvas 3D Anime Striker Game",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "lucide-react": "^0.454.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.169.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.4.1",
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^3.4.17",
+    "vite": "^6.4.6"
+  }
+}

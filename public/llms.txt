@@ -1,0 +1,7 @@
+# Granite Strikers: Veloce-24 Overdrive
+
+> 120Hz Three.js and React 3D anime striker arena featuring sub-stepped Magnus curve-spin physics, warp ring acceleration, 5 synchronized HUD canvases, 21s real-video replay simulator, 2-player & cross-tab multiplayer, procedural Web Audio, and 300 DPI CR80 Holo ID card export.
+
+- Live URL: https://tejapriyan-granite-strikers.vercel.app/
+- Repository: https://github.com/TejaPriyan/granite-strikers-veloce24
+- Author: Teja Priyan (https://github.com/TejaPriyan)

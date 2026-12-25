@@ -1,0 +1,130 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ===== Global Reset & Base ===== */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: #0a0a1a;
+  color: #e0e0e0;
+  font-family: 'Orbitron', 'Share Tech Mono', monospace;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ===== Scrollbar Styling ===== */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0a1a;
+}
+::-webkit-scrollbar-thumb {
+  background: #FFD700;
+  border-radius: 3px;
+}
+
+/* ===== Canvas Layers ===== */
+.canvas-layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.canvas-layer.interactive {
+  pointer-events: auto;
+}
+
+/* ===== HUD Text Glow Effects ===== */
+.text-glow-gold {
+  text-shadow: 0 0 10px #FFD700, 0 0 20px #FFD70080, 0 0 40px #FFD70040;
+}
+.text-glow-pink {
+  text-shadow: 0 0 10px #FF1493, 0 0 20px #FF149380, 0 0 40px #FF149340;
+}
+.text-glow-blue {
+  text-shadow: 0 0 10px #00BFFF, 0 0 20px #00BFFF80, 0 0 40px #00BFFF40;
+}
+
+/* ===== Neon Border Effect ===== */
+.neon-border {
+  border: 1px solid #FFD700;
+  box-shadow: 0 0 5px #FFD70060, inset 0 0 5px #FFD70020;
+}
+.neon-border-pink {
+  border: 1px solid #FF1493;
+  box-shadow: 0 0 5px #FF149360, inset 0 0 5px #FF149320;
+}
+
+/* ===== Glass Panel ===== */
+.glass-panel {
+  background: rgba(10, 10, 26, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 215, 0, 0.2);
+  border-radius: 8px;
+}
+
+/* ===== Gauge Animations ===== */
+@keyframes gauge-sweep {
+  0% { transform: rotate(-135deg); }
+  100% { transform: rotate(135deg); }
+}
+
+/* ===== Screen Shake ===== */
+@keyframes screen-shake {
+  0%, 100% { transform: translate(0, 0) rotate(0deg); }
+  10% { transform: translate(-3px, -2px) rotate(-0.5deg); }
+  20% { transform: translate(3px, 1px) rotate(0.5deg); }
+  30% { transform: translate(-2px, 3px) rotate(-0.3deg); }
+  40% { transform: translate(2px, -1px) rotate(0.3deg); }
+  50% { transform: translate(-1px, 2px) rotate(-0.2deg); }
+  60% { transform: translate(1px, -2px) rotate(0.2deg); }
+  70% { transform: translate(-1px, 1px) rotate(-0.1deg); }
+  80% { transform: translate(1px, -1px) rotate(0.1deg); }
+  90% { transform: translate(0px, 1px) rotate(0deg); }
+}
+
+.shake {
+  animation: screen-shake 0.3s ease-in-out;
+}
+
+/* ===== Scanline Overlay ===== */
+.scanlines::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(0, 0, 0, 0.03) 2px,
+    rgba(0, 0, 0, 0.03) 4px
+  );
+  pointer-events: none;
+  z-index: 100;
+}
+
+/* ===== Player Card ===== */
+.player-card {
+  width: 323px; /* CR80 aspect ratio */
+  height: 204px;
+  perspective: 1000px;
+  transform-style: preserve-3d;
+  transition: transform 0.1s ease-out;
+}
+
+/* ===== Keyframe for telemetry line ===== */
+@keyframes dash-flow {
+  to { stroke-dashoffset: -20; }
+}

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Granite Strikers: Veloce-24 Overdrive · 120Hz 3D Three.js Arcade Game</title>
+    <meta
+      name="description"
+      content="Play Granite Strikers: Veloce-24 Overdrive — a 120Hz Three.js and React 3D anime car-striker arena featuring Magnus curve-spin physics, warp ring acceleration, 5 synchronized HUD canvases, 2-player & cross-tab play, and CR80 Holo ID export."
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#1a1a2e" />
+    <link rel="canonical" href="https://tejapriyan-granite-strikers.vercel.app/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tejapriyan-granite-strikers.vercel.app/" />
+    <meta property="og:site_name" content="Granite Strikers: Veloce-24 Overdrive" />
+    <meta property="og:title" content="Granite Strikers: Veloce-24 Overdrive · 120Hz 3D Striker Game" />
+    <meta
+      property="og:description"
+      content="High-gloss granite 3D arena with 120Hz sub-stepped Magnus spin physics, 5 synchronized canvases, 21s replay simulation, same-screen & cross-tab 2-player modes, and procedural Web Audio."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Granite Strikers: Veloce-24 Overdrive" />
+    <meta
+      name="twitter:description"
+      content="120Hz Three.js + React 3D anime striker arena with Magnus curve-spin physics, 5 synchronized HUD canvases, and 2-player play."
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "VideoGame",
+            "name": "Granite Strikers: Veloce-24 Overdrive",
+            "url": "https://tejapriyan-granite-strikers.vercel.app/",
+            "genre": ["Arcade", "Racing", "Sports"],
+            "playMode": ["SinglePlayer", "MultiPlayer"],
+            "applicationCategory": "Game",
+            "operatingSystem": "Web Browser",
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+            "description": "120Hz sub-stepped Three.js and React 3D anime car-striker arena featuring center-mass kinetic smashes, Magnus curve-spin pucks, warp ring vortex boost, 5 synchronized canvases, 21s real-video sim mode, and 2-player multiplayer.",
+            "author": { "@type": "Person", "name": "Teja Priyan", "url": "https://github.com/TejaPriyan" }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "How do you play Granite Strikers: Veloce-24 Overdrive?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Drive using WASD + Space boost (Player 1) or Arrow Keys + Enter (Player 2), or use the on-screen touch joystick on mobile. Strike pucks center-mass for 1.45x kinetic smashes or graze off-center for up to 3000 RPM Magnus curve-spin shots."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Does Granite Strikers support 2-player and cross-tab multiplayer?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. It supports single-player target challenges, same-screen 2-player matches, and instant two-tab local play over the browser BroadcastChannel API."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        background: #0a0a1a;
+        overflow: hidden;
+        -webkit-user-select: none;
+        user-select: none;
+        touch-action: none;
+      }
+      #root {
+        width: 100vw;
+        height: 100vh;
+        position: fixed;
+        top: 0;
+        left: 0;
+      }
+      #root:empty::after {
+        content: '';
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 40px;
+        height: 40px;
+        margin: -20px 0 0 -20px;
+        border: 3px solid #FFD700;
+        border-top-color: transparent;
+        border-radius: 50%;
+        animation: spin 0.8s linear infinite;
+      }
+      @keyframes spin {
+        to { transform: rotate(360deg); }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>Granite Strikers: Veloce-24 Overdrive requires JavaScript and WebGL to play in your browser.</noscript>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
